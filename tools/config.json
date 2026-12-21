@@ -1,0 +1,33 @@
+{
+ "n": 3630,
+ "name": "Mountains & Elevation Route Planner",
+ "function": "plans a route over mountain routes from your own distance and pace: moving time, stops and overall pace (no external map or navigation)",
+ "palette": "#94a3b8",
+ "layout": "bench",
+ "port": 36300,
+ "defaults": [
+  16.0,
+  3.0,
+  3.0,
+  10.0
+ ],
+ "result": [
+  5.83,
+  5.33,
+  0.5,
+  21.88
+ ],
+ "inputs": [
+  "Distance (km, your number)",
+  "Moving speed (km/h)",
+  "Stops",
+  "Minutes per stop"
+ ],
+ "outputs": [
+  "Total time (hours)",
+  "Moving time (hours)",
+  "Stop time (hours)",
+  "Overall pace (min/km)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M8 100 L46 34 L68 70 L84 46 L112 100Z\" fill=\"#94a3b8\"/><circle cx=\"92\" cy=\"24\" r=\"11\" fill=\"#94a3b8\" opacity=\".7\"/></svg>"
+}
